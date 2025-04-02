@@ -1,0 +1,2 @@
+This is static file. here we can add those files they want to show in public. Here do not add any sensitive files
+because these files anyonne can be access.
